@@ -30,6 +30,8 @@
 | `llm_wiki_agent_qa` | LLM Wiki Agent QA | Agent-oriented QA with LLM Wiki memory available. |
 | `gbrain_agent_qa` | GBrain Agent QA | Agent-oriented QA with GBrain skill endpoints available. |
 
+All editions now share the upgraded RAG core: document chunks are persisted in MySQL, indexed by chunk ID in Milvus, and hydrated into real source text for direct QA and Agent QA.
+
 ## Run One Edition
 
 ```bash
@@ -65,4 +67,3 @@ Only run one edition at a time unless ports are changed in `.env`.
 - Runtime settings are externalized in `.env.example`.
 - Docker Compose health checks are included for key services.
 - The code is still a prototype and should be hardened before production use.
-
